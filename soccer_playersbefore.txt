@@ -1,0 +1,339 @@
+lionel messi,argentina,forward,barcelona,180M - 2018  
+cristiano ronaldo,portugal,forward,real madrid,120M - 2014  
+neymar jr,brazil,forward,paris saint-germain,222M - 2017  
+kylian mbappe,france,forward,paris saint-germain,200M - 2018  
+robert lewandowski,poland,forward,bayern munich,90M - 2018  
+kevin de bruyne,belgium,midfielder,manchester city,150M - 2021  
+mohamed salah,egypt,forward,liverpool,150M - 2018  
+erling haaland,norway,forward,manchester city,170M - 2023  
+harry kane,england,forward,tottenham hotspur,120M - 2018  
+luka modric,croatia,midfielder,real madrid,80M - 2018  
+virgil van dijk,netherlands,defender,liverpool,100M - 2019  
+sadio mane,senegal,forward,liverpool,150M - 2019  
+eden hazard,belgium,forward,chelsea,150M - 2018  
+sergio ramos,spain,defender,real madrid,60M - 2018  
+manuel neuer,germany,goalkeeper,bayern munich,45M - 2017  
+n'golo kante,france,midfielder,chelsea,100M - 2018  
+toni kroos,germany,midfielder,real madrid,80M - 2018  
+karim benzema,france,forward,real madrid,60M - 2018  
+antoine griezmann,france,forward,atletico madrid,150M - 2018  
+joao felix,portugal,forward,atletico madrid,100M - 2019  
+paul pogba,france,midfielder,manchester united,100M - 2019  
+alisson becker,brazil,goalkeeper,liverpool,80M - 2019  
+thomas muller,germany,forward,bayern munich,75M - 2016  
+raheem sterling,england,forward,manchester city,160M - 2019  
+riyad mahrez,algeria,forward,manchester city,60M - 2019  
+jack grealish,england,forward,manchester city,100M - 2021  
+gianluigi donnarumma,italy,goalkeeper,paris saint-germain,70M - 2021  
+bernardo silva,portugal,midfielder,manchester city,100M - 2019  
+jadon sancho,england,forward,borussia dortmund,130M - 2020  
+hakim ziyech,morocco,forward,ajax,45M - 2019  
+romelu lukaku,belgium,forward,inter milan,100M - 2021  
+frenkie de jong,netherlands,midfielder,barcelona,90M - 2019  
+kai havertz,germany,forward,chelsea,90M - 2020  
+achraf hakimi,morocco,defender,paris saint-germain,80M - 2021  
+bruno fernandes,portugal,midfielder,manchester united,90M - 2021  
+ciro immobile,italy,forward,lazio,50M - 2018  
+raphael varane,france,defender,real madrid,80M - 2018  
+joao cancelo,portugal,defender,manchester city,70M - 2022  
+rodri,spain,midfielder,manchester city,90M - 2022  
+kalidou koulibaly,senegal,defender,napoli,75M - 2019  
+manuel locatelli,italy,midfielder,juventus,40M - 2021  
+leon goretzka,germany,midfielder,bayern munich,70M - 2021  
+timo werner,germany,forward,rb leipzig,80M - 2020  
+serge gnabry,germany,forward,bayern munich,90M - 2021  
+memphis depay,netherlands,forward,barcelona,55M - 2015  
+thomas partey,ghana,midfielder,arsenal,50M - 2020  
+diogo jota,portugal,forward,liverpool,60M - 2022  
+martin odegaard,norway,midfielder,arsenal,60M - 2022  
+edinson cavani,uruguay,forward,paris saint-germain,60M - 2018  
+antonio rudiger,germany,defender,chelsea,40M - 2022  
+dani carvajal,spain,defender,real madrid,50M - 2018  
+ilkay gundogan,germany,midfielder,manchester city,50M - 2018  
+fabinho,brazil,midfielder,liverpool,70M - 2019  
+dele alli,england,midfielder,tottenham hotspur,100M - 2018  
+andre onana,cameroon,goalkeeper,ajax,35M - 2019  
+christian pulisic,usa,forward,chelsea,70M - 2019  
+yannick carrasco,belgium,forward,atletico madrid,40M - 2022  
+pierre-emerick aubameyang,gabon,forward,arsenal,75M - 2018  
+nabil fekir,france,midfielder,lyon,60M - 2018  
+julian brandt,germany,forward,borussia dortmund,50M - 2019  
+dani olmo,spain,forward,rb leipzig,50M - 2022  
+ben chilwell,england,defender,chelsea,45M - 2021  
+thibaut courtois,belgium,goalkeeper,real madrid,75M - 2018  
+marcos llorente,spain,midfielder,atletico madrid,80M - 2021  
+lautaro martinez,argentina,forward,inter milan,100M - 2021  
+federico valverde,uruguay,midfielder,real madrid,100M - 2022  
+gerard pique,spain,defender,barcelona,50M - 2018  
+lucas hernandez,france,defender,bayern munich,80M - 2019  
+matteo guendouzi,france,midfielder,marseille,40M - 2022  
+rodrigo bentancur,uruguay,midfielder,tottenham hotspur,50M - 2023  
+mikel oyarzabal,spain,forward,real sociedad,70M - 2020  
+ivan perisic,croatia,forward,inter milan,40M - 2018  
+andrea belotti,italy,forward,torino,50M - 2017  
+gabriel jesus,brazil,forward,manchester city,80M - 2020  
+joao moutinho,portugal,midfielder,monaco,30M - 2015  
+julian alvarez,argentina,forward,manchester city,50M - 2022  
+marcus rashford,england,forward,manchester united,80M - 2019  
+isco,spain,midfielder,real madrid,90M - 2018  
+andrej kramaric,croatia,forward,hoffenheim,40M - 2019  
+martin skrtel,slovakia,defender,liverpool,20M - 2014  
+aleksandar kolarov,serbia,defender,manchester city,20M - 2014  
+alvaro morata,spain,forward,chelsea,70M - 2018  
+hugo lloris,france,goalkeeper,tottenham hotspur,25M - 2018  
+david alaba,austria,defender,bayern munich,70M - 2018  
+keylor navas,costa rica,goalkeeper,real madrid,18M - 2018  
+domenico berardi,italy,forward,sassuolo,50M - 2022  
+james rodriguez,colombia,midfielder,real madrid,80M - 2015  
+thiago silva,brazil,defender,paris saint-germain,50M - 2016  
+federico chiesa,italy,forward,juventus,80M - 2021  
+dusan tadic,serbia,forward,ajax,20M - 2019  
+teemu pukki,finland,forward,norwich city,10M - 2019  
+hakim ziyech,morocco,forward,ajax,45M - 2019  
+pierre-emerick aubameyang,gabon,forward,arsenal,75M - 2018  
+rodrigo,spain,midfielder,valencia,50M - 2020  
+ousmane dembele,france,forward,barcelona,120M - 2018  
+david silva,spain,midfielder,manchester city,60M - 2018  
+victor osimhen,nigeria,forward,napoli,120M - 2023  
+casemiro,brazil,midfielder,real madrid,90M - 2020  
+romelu lukaku,belgium,forward,inter milan,100M - 2021  
+dani alves,brazil,defender,barcelona,35M - 2015  
+joao moutinho,portugal,midfielder,monaco,30M - 2015  
+koke,spain,midfielder,atletico madrid,90M - 2018  
+rafael leao,portugal,forward,milan,120M - 2023  
+luka jovic,serbia,forward,real madrid,60M - 2019  
+gianluigi buffon,italy,goalkeeper,paris saint-germain,20M - 2018  
+joao felix,portugal,forward,atletico madrid,100M - 2019  
+mauro icardi,argentina,forward,inter milan,100M - 2018  
+giovanni reyna,usa,forward,borussia dortmund,42M - 2021  
+nicolo barella,italy,midfielder,inter milan,80M - 2023  
+paulinho,brazil,midfielder,guangzhou evergrande,40M - 2018  
+denis cheryshev,russia,forward,real madrid,15M - 2015  
+christian eriksen,denmark,midfielder,tottenham hotspur,100M - 2019  
+maximilian arnold,germany,midfielder,vfl wolfsburg,30M - 2021  
+ricardo pereira,portugal,defender,leicester city,35M - 2020  
+james ward-prowse,england,midfielder,southampton,40M - 2023  
+angel di maria,argentina,forward,paris saint-germain,75M - 2015  
+alexis sanchez,chile,forward,arsenal,70M - 2017  
+jean michael seri,ivory coast,midfielder,nice,40M - 2018  
+gerard moreno,spain,forward,villarreal,50M - 2021  
+leon bailey,jamaica,forward,bayer leverkusen,40M - 2019  
+matthias ginter,germany,defender,borussia monchengladbach,40M - 2018  
+thorgan hazard,belgium,forward,borussia dortmund,40M - 2019  
+adrien rabiot,france,midfielder,juventus,35M - 2022  
+dominik szoboszlai,hungary,midfielder,rb leipzig,40M - 2023  
+wout weghorst,netherlands,forward,wolfsburg,30M - 2021  
+aaron wan-bissaka,england,defender,manchester united,40M - 2019  
+eduardo camavinga,france,midfielder,real madrid,70M - 2021  
+kalvin phillips,england,midfielder,manchester city,50M - 2021  
+nicolas otamendi,argentina,defender,manchester city,35M - 2016  
+lorenzo insigne,italy,forward,napoli,75M - 2018  
+joao cancelo,portugal,defender,manchester city,70M - 2022  
+alvaro odriozola,spain,defender,real madrid,35M - 2018  
+riccardo sottil,italy,forward,fiorentina,15M - 2023  
+pau torres,spain,defender,villarreal,50M - 2021  
+kingsley coman,france,forward,bayern munich,70M - 2021  
+joao mario,portugal,midfielder,inter milan,45M - 2016  
+cristian romero,argentina,defender,tottenham hotspur,55M - 2022  
+duvan zapata,colombia,forward,atalanta,50M - 2020  
+jack harrison,england,forward,leeds united,20M - 2022  
+david neres,brazil,forward,ajax,40M - 2019  
+christian pulisic,usa,forward,chelsea,70M - 2019  
+joao mario,portugal,midfielder,inter milan,45M - 2016  
+dani carvajal,spain,defender,real madrid,50M - 2018  
+pedro neto,portugal,forward,wolverhampton wanderers,45M - 2023  
+ryan gravenberch,netherlands,midfielder,ajax,35M - 2022  
+moussa diaby,france,forward,bayer leverkusen,60M - 2023  
+marcos acuna,argentina,defender,sevilla,25M - 2018  
+florian wirtz,germany,midfielder,bayer leverkusen,85M - 2023  
+benjamin pavard,france,defender,bayern munich,45M - 2022  
+callum hudson-odoi,england,forward,chelsea,50M - 2020  
+samuel chukwueze,nigeria,forward,villarreal,40M - 2020  
+nuno mendes,portugal,defender,paris saint-germain,70M - 2023  
+raphinha,brazil,forward,barcelona,60M - 2023  
+gavi,spain,midfielder,barcelona,90M - 2023  
+pedri,spain,midfielder,barcelona,100M - 2023  
+julian brandt,germany,forward,borussia dortmund,50M - 2019  
+jose maria gimenez,uruguay,defender,atletico madrid,70M - 2018  
+mohamed elneny,egypt,midfielder,arsenal,12M - 2016  
+wilfred ndidi,nigeria,midfielder,leicester city,60M - 2019  
+pele,brazil,forward,santos,unknown  
+maradona,argentina,forward,napoli,unknown  
+zinedine zidane,france,midfielder,real madrid,unknown  
+ronaldinho,brazil,forward,barcelona,unknown  
+thierry henry,france,forward,arsenal,unknown  
+david beckham,england,midfielder,manchester united,unknown  
+roberto baggio,italy,forward,juventus,unknown  
+johan cruyff,netherlands,forward,barcelona,unknown  
+franz beckenbauer,germany,defender,bayern munich,unknown  
+george best,northern ireland,forward,manchester united,unknown  
+paolo maldini,italy,defender,milan,unknown  
+alessandro del piero,italy,forward,juventus,unknown  
+michel platini,france,midfielder,juventus,unknown  
+gianluigi buffon,italy,goalkeeper,juventus,20M - 2018  
+ruud gullit,netherlands,forward,milan,unknown  
+marco van basten,netherlands,forward,milan,unknown  
+ryan giggs,wales,forward,manchester united,unknown  
+francesco totti,italy,forward,roma,unknown  
+carlos tevez,argentina,forward,juventus,unknown  
+kaka,brazil,midfielder,milan,unknown  
+edgar davids,netherlands,midfielder,juventus,unknown  
+luis figo,portugal,forward,real madrid,unknown  
+#2nd parte
+vinicius junior,brazil,forward,real madrid,120M - 2023
+joshua kimmich,germany,midfielder,bayern munich,90M - 2022
+phil foden,england,midfielder,manchester city,110M - 2023
+ruben dias,portugal,defender,manchester city,80M - 2021
+jamal musiala,germany,midfielder,bayern munich,100M - 2023
+declan rice,england,midfielder,arsenal,105M - 2023
+alexander-isak,sweden,forward,newcastle united,70M - 2022
+nico williams,spain,forward,athletic bilbao,50M - 2023
+dominik livakovic,croatia,goalkeeper,fenerbahce,25M - 2023
+xavi simons,netherlands,midfielder,psv eindhoven,40M - 2023
+kim min-jae,south korea,defender,bayern munich,60M - 2023
+sandro tonali,italy,midfielder,newcastle united,70M - 2023
+enzo fernandez,argentina,midfielder,chelsea,120M - 2023
+mykhailo mudryk,ukraine,forward,chelsea,100M - 2023
+goncalo ramos,portugal,forward,paris saint-germain,80M - 2023
+takefusa kubo,japan,forward,real sociedad,50M - 2023
+marc cucurella,spain,defender,chelsea,65M - 2022
+sofyan amrabat,morocco,midfielder,manchester united,40M - 2023
+moises caicedo,ecuador,midfielder,chelsea,115M - 2023
+antonio silva,portugal,defender,benfica,50M - 2023
+alessandro bastoni,italy,defender,inter milan,70M - 2023
+khvicha kvaratskhelia,georgia,forward,napoli,85M - 2023
+jude bellingham,england,midfielder,real madrid,150M - 2023
+ronald araujo,uruguay,defender,barcelona,80M - 2023
+lucas paqueta,brazil,midfielder,west ham united,60M - 2022
+andrew robertson,scotland,defender,liverpool,65M - 2021
+youssoufa moukoko,germany,forward,borussia dortmund,35M - 2023
+nicolas jackson,senegal,forward,chelsea,40M - 2023
+marcus thuram,france,forward,inter milan,35M - 2023
+mason mount,england,midfielder,manchester united,70M - 2023
+iker muniain,spain,forward,athletic bilbao,30M - 2022
+ansu fati,spain,forward,barcelona,75M - 2021
+angel correa,argentina,forward,atletico madrid,50M - 2021
+emiliano martinez,argentina,goalkeeper,aston villa,35M - 2022
+yves bissouma,mali,midfielder,tottenham hotspur,35M - 2022
+lisandro martinez,argentina,defender,manchester united,55M - 2022
+alejandro garnacho,argentina,forward,manchester united,40M - 2023
+wilfried singo,ivory coast,defender,monaco,25M - 2023
+davide calabria,italy,defender,milan,30M - 2022
+sven botman,netherlands,defender,newcastle united,45M - 2022
+serhou guirassy,guinea,forward,vfb stuttgart,20M - 2023
+heung min son,south korea,forward,tottenham hotspur,70M - 2021
+trent alexander arnold,england,defender,liverpool,90M - 2023
+mike maignan,france,goalkeeper,milan,45M - 2021
+james maddison,england,midfielder,tottenham hotspur,50M - 2023
+lois openda,belgium,forward,rb leipzig,45M - 2023
+jeremie frimpong,netherlands,defender,bayer leverkusen,40M - 2023
+oriol romeu,spain,midfielder,barcelona,10M - 2023
+diego simeone,argentina,forward,atletico madrid,unknown (retired)
+zlatan ibrahimovic,sweden,forward,milan,5M - 2022
+arjen robben,netherlands,forward,bayern munich,unknown (retired)
+xavi hernandez,spain,midfielder,barcelona,unknown (retired)
+andres iniesta,spain,midfielder,barcelona,unknown (retired)
+ferenc puskas,hungary,forward,real madrid,unknown (retired)
+roberto carlos,brazil,defender,real madrid,unknown (retired)
+dennis bergkamp,netherlands,forward,arsenal,unknown (retired)
+patrick vieira,france,midfielder,arsenal,unknown (retired)
+pavel nedved,czech republic,midfielder,juventus,unknown (retired)
+raul gonzalez,spain,forward,real madrid,unknown (retired)
+steven gerrard,england,midfielder,liverpool,unknown (retired)
+didier drogba,ivory coast,forward,chelsea,unknown (retired)
+andrea pirlo,italy,midfielder,juventus,unknown (retired)
+wayne rooney,england,forward,manchester united,unknown (retired)
+bastian schweinsteiger,germany,midfielder,bayern munich,unknown (retired)
+philipp lahm,germany,defender,bayern munich,unknown (retired)
+carles puyol,spain,defender,barcelona,unknown (retired)
+sergio aguero,argentina,forward,manchester city,70M - 2014
+iker casillas,spain,goalkeeper,real madrid,25M - 2015
+david villa,spain,forward,barcelona,40M - 2010
+nemanja vidic,serbia,defender,manchester united,30M - 2010
+luis suarez,uruguay,forward,barcelona,85M - 2014
+mesut ozil,germany,midfielder,real madrid,50M - 2013
+franck ribery,france,forward,bayern munich,35M - 2010
+arjen robben,netherlands,forward,bayern munich,25M - 2009
+sergio busquets,spain,midfielder,barcelona,unknown
+thiago alcantara,spain,midfielder,liverpool,30M - 2020
+hakan calhanoglu,turkey,midfielder,inter milan,45M - 2021
+mats hummels,germany,defender,borussia dortmund,40M - 2019
+ivan rakitic,croatia,midfielder,sevilla,15M - 2020
+caglar soyuncu,turkey,defender,atletico madrid,25M - 2023
+diego costa,spain,forward,atletico madrid,60M - 2018
+jordan henderson,england,midfielder,ajax,15M - 2023
+miralem pjanic,bosnia,midfielder,barcelona,60M - 2020
+marc andre ter stegen,germany,goalkeeper,barcelona,50M - 2017
+james milner,england,midfielder,brighton,5M - 2023
+jorginho,italy,midfielder,arsenal,15M - 2023
+angel di maria,argentina,forward,benfica,10M - 2023
+yaya toure,ivory coast,midfielder,manchester city,unknown (retired)
+edgar davids,netherlands,midfielder,juventus,unknown (retired)
+clarence seedorf,netherlands,midfielder,milan,unknown (retired)
+hernan crespo,argentina,forward,chelsea,unknown (retired)
+gabriel batistuta,argentina,forward,fiorentina,unknown (retired)
+paul scholes,england,midfielder,manchester united,unknown (retired)
+gary neville,england,defender,manchester united,unknown (retired)
+john terry,england,defender,chelsea,unknown (retired)
+petr cech,czech republic,goalkeeper,chelsea,unknown (retired)
+riquelme,argentina,midfielder,boca juniors,unknown (retired)
+andriy shevchenko,ukraine,forward,chelsea,45M - 2006
+alexis mac allister,argentina,midfielder,liverpool,70M - 2023
+bukayo saka,england,forward,arsenal,120M - 2023
+christopher nkunku,france,forward,chelsea,80M - 2023
+randal kolo muani,france,forward,paris saint-germain,85M - 2023
+dayot upamecano,france,defender,bayern munich,70M - 2022
+josko gvardiol,croatia,defender,manchester city,90M - 2023
+jules kounde,france,defender,barcelona,70M - 2022
+aurelien tchouameni,france,midfielder,real madrid,90M - 2022
+nico schlotterbeck,germany,defender,borussia dortmund,50M - 2022
+jeremy doku,belgium,forward,manchester city,65M - 2023
+evan ferguson,ireland,forward,brighton,55M - 2023
+takehiro tomiyasu,japan,defender,arsenal,35M - 2022
+amadou onana,belgium,midfielder,everton,50M - 2023
+rasmus hojlund,denmark,forward,manchester united,75M - 2023
+moussa dembele,france,forward,lyon,40M - 2022
+alfredo di stefano,argentina,forward,real madrid,unknown (retired)
+gerd muller,germany,forward,bayern munich,unknown (retired)
+eusebio,portugal,forward,benfica,unknown (retired)
+bobby charlton,england,midfielder,manchester united,unknown (retired)
+franco baresi,italy,defender,milan,unknown (retired)
+paolo rossi,italy,forward,juventus,unknown (retired)
+rivaldo,brazil,midfielder,barcelona,unknown (retired)
+hristo stoichkov,bulgaria,forward,barcelona,unknown (retired)
+lev yashin,russia,goalkeeper,dynamo moscow,unknown (retired)
+dino zoff,italy,goalkeeper,juventus,unknown (retired)
+giacinto facchetti,italy,defender,inter milan,unknown (retired)
+george weah,liberia,forward,milan,unknown (retired)
+jari litmanen,finland,forward,ajax,unknown (retired)
+michael ballack,germany,midfielder,chelsea,unknown (retired)
+oliver kahn,germany,goalkeeper,bayern munich,unknown (retired)
+kaoru mitoma,japan,forward,brighton,50M - 2023
+mohammed kudus,ghana,midfielder,west ham united,50M - 2023
+nico williams,spain,forward,athletic bilbao,50M - 2023
+alex grimaldo,spain,defender,bayer leverkusen,40M - 2023
+jeremie frimpong,netherlands,defender,bayer leverkusen,45M - 2023
+oriol romeu,spain,midfielder,barcelona,10M - 2023
+marc guehi,england,defender,crystal palace,45M - 2023
+mohammed salisu,ghana,defender,monaco,30M - 2023
+kieran tierney,scotland,defender,real sociedad,35M - 2023
+sergej milinkovic savic,serbia,midfielder,al-hilal,50M - 2023
+lucas moura,brazil,forward,tottenham hotspur,20M - 2022
+alex telles,brazil,defender,al-nassr,15M - 2023
+diego jota,portugal,forward,al-ittihad,40M - 2023
+ruben neves,portugal,midfielder,al-hilal,55M - 2023
+yassine bounou,morocco,goalkeeper,al-hilal,25M - 2023
+sadio mane,senegal,forward,al-nassr,45M - 2023
+rogerio,brazil,defender,sassuolo,20M - 2023
+joao palhinha,portugal,midfielder,fulham,50M - 2023
+noussair mazraoui,morocco,defender,bayern munich,35M - 2023
+james tavernier,england,defender,rangers,15M - 2023
+marc roca,spain,midfielder,leeds united,20M - 2023
+lautaro blanco,argentina,defender,elche,10M - 2023
+manuel akanji,switzerland,defender,manchester city,45M - 2022
+brendan rodgers,northern ireland,manager,celtic,unknown (retired)
+cesc fabregas,spain,midfielder,como,unknown (retired)
+fernando torres,spain,forward,atletico madrid,unknown (retired)
+samuel eto'o,cameroon,forward,barcelona,unknown (retired)
+xabi alonso,spain,midfielder,bayern munich,unknown (retired)
+lucas podolski,germany,forward,koln,unknown (retired)
